@@ -1,4 +1,4 @@
-# "+" 是怎么连接字符串的？（JDK1.7及以上）
+## "+" 是怎么连接字符串的？（JDK1.7及以上）
 
 **总结：**
 * 使用 "+" 连接字符串时，实际上是使用临时创建的StringBuilder对象来辅助完成的。
@@ -15,4 +15,4 @@ String y = s + "def"; // s和"def"都是编译时常量，不会创建StringBuil
 String z = y + "abc"; // y是变量，则在运行时会创建StringBuilder对象
 ```
 
-# 不可修改的String对象
+## 不可修改的String对象
